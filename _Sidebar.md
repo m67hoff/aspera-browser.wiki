@@ -3,6 +3,7 @@
 ## download
 # Admin
 ## insatll
+[Installation Guide](doc/Installation_Guide.md)
 ### linux
 ### win 
 ### docker
