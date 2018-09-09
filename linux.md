@@ -1,4 +1,4 @@
-![](img/aspera.png
+![](img/aspera.png)
 ### Install and run it on you own Server
 
 AsperaBrowser can run on the same system as the Aspera Highspeed Transfer Server or on a separate system with https access to the NodeAPI of the Transfer Server.
