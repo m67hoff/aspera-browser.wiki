@@ -1,21 +1,4 @@
-![](/doc/img/aspera.png)
-## AsperaBrowser -  node.js Server
-
-a simple node.js server to run the AsperaBrowser Angular WebApp.
-
-It provides all static files (from folder "webapp") for the AsperaBrowser. And also works as simple "REST proxy" for the Aspera NodeAPI, to forward REST calls from the AsperaBrowser WebApp to the NodeAPI on the specified Aspera Transfer Server.
-(The Rest-call forward is needed to avoid CORS and SSL exceptions form the client Browser)
-
-(:exclamation: At the moment this is just a personal project for me to get familiar with the Aspera APIs and technology, and not an "official" open source project from IBM / Aspera)
-
-### See it live:
-A sample is deployed on IBM Cloud:
-[asperabrowser.mybluemix.net](https://asperabrowser.mybluemix.net)
-(This sample is preconfigured with a login to the Aspera Demoserver. Just click login)
-
-#### AsperaBrowser WebApp:
-this node.js server is just a server side "helper" to provide the AsperaBrowser WebApp. The Angular App (source) is maintained on [GitHub aspera-browser project](https://github.com/m67hoff/aspera-browser)
-
+![](img/aspera.png
 ### Install and run it on you own Server
 
 AsperaBrowser can run on the same system as the Aspera Highspeed Transfer Server or on a separate system with https access to the NodeAPI of the Transfer Server.
@@ -53,6 +36,3 @@ asperabrowser -s
 ```
 asperabrowser --defaults
 ```
-### Additional Infos
-More ways to install and run AsperaBrowser are explained in the
-[Installation Guide](/doc/Installation_Guide.md)
