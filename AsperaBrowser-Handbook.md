@@ -1,4 +1,4 @@
-![](doc/img/aspera.png)
+![](img/aspera.png)
 ![](https://github.com/m67hoff/aspera-browser/blob/master/doc/img/aspera.png)
 # Introduction
 
