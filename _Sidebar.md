@@ -28,4 +28,4 @@
 
 [Branches & DevOPs](barnch)
 
-[Build & Test locale](build)
+[Build & Test local](build)
