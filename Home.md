@@ -3,7 +3,7 @@
 
 AsperaBrowser is an Angular SPA (single page app) using Aspera Connect API and Node API for file and folder upload & download. The UI is using Angular Material components.
  
-(:exclamation: At the moment this is just a personal project for me to get familiar with the Aspera APIs and technology, and not an "official" open source project from IBM / Aspera)
+(:exclamation: At the moment this is just a personal project, to get familiar with the Aspera APIs and technology, and not an "official" open source project from IBM / Aspera)
 
 #### Features:
 - modern, fast & intuitive to use WebUI
