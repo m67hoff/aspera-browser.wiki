@@ -1,12 +1,11 @@
-![](img/aspera.png)
-### Install and run it on you own Server
+## Install and run on Linux (CentOS)
+#### :wrench: Beta version: docu and setup currently under work!
 
-AsperaBrowser can run on the same system as the Aspera Highspeed Transfer Server or on a separate system with https access to the NodeAPI of the Transfer Server.
 The easiest way to install AsperaBrowser is to use the npm module.
 
-### Install on CentOS
+AsperaBrowser can run on the same system as the Aspera Highspeed Transfer Server or on a separate system with https access to the NodeAPI of the Transfer Server.
+
 (all steps need to run root)
-#### :wrench: Beta version: docu and setup currently under work!
 
 Install Node.js 
 - https://nodejs.org/en/download
