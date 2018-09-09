@@ -1,14 +1,31 @@
 #### AsperaBrowser Handbook
-[Intro](Home.md)
+[Intro](Home)
+
 #### User Guide
+[Login](login) 
+
+[upload & download](upload) 
+
 #### Admin Guide
 ##### Installation
-[linux](linux.md) 
-[Windows](win.md)
-[Mac](mac.md)
-[Docker](docker.md)
+[linux](linux) 
+
+[Windows](win)
+
+[Mac](mac)
+
+[Docker](docker)
+
+[Cloud Foundry (bluemix)](cf)
+
 ##### Configuration 
-[Node.js server](server.md)
-[webclient](webclient.md)
+[Node.js server](server)
+
+[webclient](webclient)
+
 #### Developers Guide
-[Architecture Overview](Architecture.md)
+[Architecture Overview](architecture)
+
+[Branches & DevOPs](barnch)
+
+[Build & Test locale](build)
