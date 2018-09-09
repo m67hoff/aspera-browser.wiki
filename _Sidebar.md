@@ -8,7 +8,7 @@
 
 #### Admin Guide
 ##### Installation
-[linux](linux) 
+[Linux](linux) 
 
 [Windows](win)
 
