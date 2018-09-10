@@ -1,4 +1,5 @@
 ## AsperaBrowser -  Installation Guide
+#### :wrench: Beta version: docu and setup currently under work!
 
 ### run & test local development version
 (Prereq: Node.js,npm and angular cli installed)

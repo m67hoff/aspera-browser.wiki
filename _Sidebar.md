@@ -2,9 +2,15 @@
 [Intro](Home)
 
 #### User Guide
-[Login](login) 
+[Start](use#start) 
 
-[upload & download](upload) 
+[Login](use#login) 
+
+[Upload & download](use#download) 
+
+[aslmcli goto](use#goto)
+
+[screen shots](screenshots) 
 
 #### Admin Guide
 ##### Installation
@@ -19,13 +25,13 @@
 [Cloud Foundry (bluemix)](cf)
 
 ##### Configuration 
-[Node.js server](server)
+[Node.js server](config#server)
 
-[webclient](webclient)
+[webclient](config#client)
 
 #### Developers Guide
 [Architecture Overview](architecture)
 
-[Branches & DevOPs](barnch)
+[Branches & DevOPs](branch)
 
 [Build & Test local](build)
