@@ -1,8 +1,7 @@
 ## Aspera Browser User Guide 
 #### :wrench: Beta version: docu and setup currently under work!
 
-### startup and prereqs [#](#start)
-
+### startup and prereqs
 Aspera Connect
 
 ask 
@@ -11,7 +10,7 @@ click *
 
 
 
-### login  [](#login)
+### login
 
 token vs system auth
 
@@ -22,14 +21,14 @@ sample acess kex
 
 
 
-### upload download  [](#download)
+### upload download
 
 drag-n-drop
 
 connect plugin settings
 
 
-### goto aslmcli  [](#goto)
+### goto aslmcli
 
 ##### aslmcli  
 https://www.rubydoc.info/gems/asperalm

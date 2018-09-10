@@ -18,8 +18,7 @@ asperabrowser -s
 asperabrowser --defaults
 ```
 
-### node.js server config [#](#server)
-
+### node.js server config
 #### serverconfig.json:
 ```
 {
@@ -35,8 +34,7 @@ asperabrowser --defaults
 }
 ```
 
-### Angular app - client side config  [](#client)
-
+### Angular app - client side config
 #### webappconfig.json:
 ```
 {

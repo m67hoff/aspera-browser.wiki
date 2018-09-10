@@ -10,7 +10,7 @@
 
 [aslmcli goto](use#goto)
 
-[screen shots](screenshots) 
+[screen shots](screenshoots) 
 
 #### Admin Guide
 ##### Installation
