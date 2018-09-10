@@ -1,14 +1,14 @@
-#### AsperaBrowser Handbook
+#### AsperaBrowser-Handbook
 [Intro](Home)
 
 #### User Guide
-[Start](use#start) 
+[Start](use##startup-and-prereqs) 
 
 [Login](use#login) 
 
-[Upload & download](use#download) 
+[Upload & download](use#upload-download) 
 
-[aslmcli goto](use#goto)
+[aslmcli goto](use#goto-aslmcli)
 
 [screen shots](screenshoots) 
 
@@ -25,9 +25,11 @@
 [Cloud Foundry (bluemix)](cf)
 
 ##### Configuration 
-[Node.js server](config#server)
+[Node.js server](config#nodejs-server-config)
 
-[webclient](config#client)
+[webclient](config#angular-app---client-side-config)
+
+[npm module](config#npm-module-config)
 
 #### Developers Guide
 [Architecture Overview](architecture)

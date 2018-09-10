@@ -1,4 +1,4 @@
-## congiguration 
+## configuration 
 #### :wrench: Beta version: docu and setup currently under work!
 
 
@@ -20,7 +20,7 @@ asperabrowser --defaults
 
 ### node.js server config
 #### serverconfig.json:
-```
+``` json
 {
     "LOGLEVEL": "info",
     "PORT": 8888,
@@ -36,7 +36,7 @@ asperabrowser --defaults
 
 ### Angular app - client side config
 #### webappconfig.json:
-```
+``` json
 {
     "app": {
         "logLevel": "INFO",

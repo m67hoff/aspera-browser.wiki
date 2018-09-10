@@ -37,7 +37,7 @@ add config in aslmcli
 
 run
 
-```
+``` shell
 aslmcli node asperabrowser
 aslmcli node asperabrowser -Pyour_config_name 
 
