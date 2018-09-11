@@ -13,7 +13,9 @@
 [screen shots](screenshoots) 
 
 #### Admin Guide
-##### Installation
+[Overview](admin-overiew) 
+
+##### Server Installation
 [Linux](linux) 
 
 [Windows](win)
@@ -30,6 +32,10 @@
 [webclient](config#angular-app---client-side-config)
 
 [npm module](config#npm-module-config)
+
+[Https & SSL certificates](https)
+ 
+[Hosting connect](connect) 
 
 #### Developers Guide
 [Architecture Overview](architecture)
