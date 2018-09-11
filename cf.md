@@ -1,17 +1,6 @@
 ## AsperaBrowser -  Installation Guide
 #### :wrench: Beta version: docu and setup currently under work!
 
-### run & test local development version
-(Prereq: Node.js,npm and angular cli installed)
-
-Git clone
-
-npm install in both dirs
-
-Run `npm start` to start the Angular Live Development Server
-
-Run the node.js server in dir with `npm run live`
- 
 
 ### Build & deploy to IBM Cloud
 (Prereq:  Node.js,npm, angular-cli, cloud-foundry-cli installed and IBM Bluemix account )
