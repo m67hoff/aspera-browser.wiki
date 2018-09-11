@@ -1,6 +1,8 @@
 ![](img/aspera.png)
 # Introduction
+#### :wrench: Beta version: docu and setup currently under work!
 
+todo: create docu
 AsperaBrowser is an Angular SPA (single page app) using Aspera Connect API and Node API for file and folder upload & download. The UI is using Angular Material components.
 
 #### Features:
