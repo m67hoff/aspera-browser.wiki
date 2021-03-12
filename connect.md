@@ -9,4 +9,5 @@ Download the newest Connect SDK (zip file)  from IBM Fixcentral:  https://www.ib
 
 ![](img/fixcentral_seach.png)
 
-At time written this "direct link" worked: https://www.ibm.com/search?lang=en&cc=us&facetTabs=fixes&tabType[0]=support&origin=fc&q=connectsdk
+(at time written this ["direct link"]("https://www.ibm.com/search?lang=en&cc=us&facetTabs=fixes&tabType[0]=support&origin=fc&q=connectsdk
+) worked.)
